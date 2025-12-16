@@ -1,0 +1,24 @@
+/*
+ * Digispark - Open Settings (Windows)
+ * کلید میانبر: Win + I
+ * توضیح: باز کردن تنظیمات ویندوز
+ */
+
+#include "DigiKeyboard.h"
+
+void setup() {
+  pinMode(1, OUTPUT);
+  DigiKeyboard.delay(2000);
+  
+  // Win + I
+  DigiKeyboard.sendKeyStroke(KEY_I, MOD_GUI_LEFT);
+  
+  digitalWrite(1, HIGH);
+  DigiKeyboard.delay(500);
+  digitalWrite(1, LOW);
+}
+
+void loop() {
+  // Nothing
+}
+
