@@ -12,7 +12,7 @@
 void typeStr(const char* s) {
   for (const char* p = s; *p; p++) {
     DigiKeyboard.write((uint8_t)*p);
-    DigiKeyboard.delay(30);
+    DigiKeyboard.delay(50);
   }
 }
 

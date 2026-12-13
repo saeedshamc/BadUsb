@@ -69,7 +69,7 @@ void loop() {
 
     // 1) Win + R
     DigiKeyboard.sendKeyStroke(KEY_R, MOD_GUI_LEFT);
-    DigiKeyboard.delay(1000);
+    DigiKeyboard.delay(1500);
 
     // 2) Type "CMD" via Alt codes (layout independent)
     typeAsciiString("CMD");

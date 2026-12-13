@@ -12,13 +12,13 @@
 void typeStr(const char* s) {
   for (const char* p = s; *p; p++) {
     DigiKeyboard.write((uint8_t)*p);
-    DigiKeyboard.delay(30);
+    DigiKeyboard.delay(50);
   }
 }
 
 void runDlg(const char* cmd) {
   DigiKeyboard.sendKeyStroke(KEY_R, MOD_GUI_LEFT);
-  DigiKeyboard.delay(900);
+  DigiKeyboard.delay(1500);
   typeStr(cmd);
   DigiKeyboard.delay(400);
   DigiKeyboard.sendKeyStroke(KEY_ENTER);

@@ -58,7 +58,7 @@ void typeAsciiString(const char* s) {
 
 void runDlg(const char* asciiCmd) {
   DigiKeyboard.sendKeyStroke(KEY_R, MOD_GUI_LEFT);
-  DigiKeyboard.delay(900);
+  DigiKeyboard.delay(1500);
   typeAsciiString(asciiCmd);
   DigiKeyboard.delay(400);
   DigiKeyboard.sendKeyStroke(KEY_ENTER);
