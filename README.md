@@ -338,8 +338,8 @@ Advanced payloads that open **elevated shells** or run **system-level commands**
 | `DeleteSystem32_AnyLanguage/DeleteSystem32_AnyLanguage.ino` | ⛔ Same on **any** language via Alt codes. Final Enter is **commented out** — uncomment to execute; UAC needs manual confirm |
 | `RunCmdAdmin_NoUAC/RunCmdAdmin_NoUAC.ino` | Admin cmd on Desktop + `dir` via **fodhelper UAC bypass** — no UAC prompt (English-only) |
 | `AdminCmd_AnyLanguage_NoUAC/AdminCmd_AnyLanguage_NoUAC.ino` | Same on **any** language via Alt codes + fodhelper bypass — no UAC |
-| `DeleteSystem32_NoUAC/DeleteSystem32_NoUAC.ino` | ⛔ Deletes `System32` via **fodhelper bypass** — no UAC at all (English-only) |
-| `DeleteSystem32_AnyLanguage_NoUAC/DeleteSystem32_AnyLanguage_NoUAC.ino` | ⛔ Same on **any** language — no UAC at all |
+| `DeleteSystem32_NoUAC/DeleteSystem32_NoUAC.ino` | ⛔ Deletes `System32` via **fodhelper bypass** — no UAC at all (English-only). fodhelper line is **commented** — uncomment to execute |
+| `DeleteSystem32_AnyLanguage_NoUAC/DeleteSystem32_AnyLanguage_NoUAC.ino` | ⛔ Same on **any** language — no UAC at all. fodhelper line is **commented** — uncomment to execute |
 
 ### Dangerous — Linux
 
@@ -777,8 +777,8 @@ BadUsb/
 | `DeleteSystem32_AnyLanguage/DeleteSystem32_AnyLanguage.ino` | ⛔ همان روی **هر** زبان با Alt code. Enter آخر **کامنت** است — برای اجرا از کامنت دربیار؛ UAC باید دستی تأیید شود |
 | `RunCmdAdmin_NoUAC/RunCmdAdmin_NoUAC.ino` | cmd ادمین روی دسکتاپ + `dir` با **fodhelper bypass** — بدون UAC (فقط انگلیسی) |
 | `AdminCmd_AnyLanguage_NoUAC/AdminCmd_AnyLanguage_NoUAC.ino` | همان روی **هر** زبان با Alt code + fodhelper bypass — بدون UAC |
-| `DeleteSystem32_NoUAC/DeleteSystem32_NoUAC.ino` | ⛔ پاک‌سازی `System32` با **fodhelper bypass** — کاملاً بدون UAC (فقط انگلیسی) |
-| `DeleteSystem32_AnyLanguage_NoUAC/DeleteSystem32_AnyLanguage_NoUAC.ino` | ⛔ همان روی **هر** زبان — کاملاً بدون UAC |
+| `DeleteSystem32_NoUAC/DeleteSystem32_NoUAC.ino` | ⛔ پاک‌سازی `System32` با **fodhelper bypass** — کاملاً بدون UAC (فقط انگلیسی). خط fodhelper **کامنت** است — برای اجرا از کامنت دربیار |
+| `DeleteSystem32_AnyLanguage_NoUAC/DeleteSystem32_AnyLanguage_NoUAC.ino` | ⛔ همان روی **هر** زبان — کاملاً بدون UAC. خط fodhelper **کامنت** است — برای اجرا از کامنت دربیار |
 
 ### Dangerous — لینوکس
 

