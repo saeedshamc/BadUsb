@@ -2,7 +2,7 @@
 
 A collection of keyboard shortcut scripts for Digispark ATtiny85 board.
 
-This repository contains **185 scripts** for automating keyboard shortcuts across **5 different platforms**.
+This repository contains **186 scripts** for automating keyboard shortcuts across **5 different platforms**, plus an advanced **Dangerous** section for admin/root-level payloads.
 
 ---
 
@@ -15,7 +15,8 @@ This repository contains **185 scripts** for automating keyboard shortcuts acros
 | 🍎 macOS | 30 | ✅ Complete |
 | 🤖 Android | 30 | ✅ Complete |
 | 📱 iOS/iPadOS | 25 | ✅ Complete |
-| **Total** | **185** | ✅ |
+| ⚠️ Dangerous | 1 | ✅ Complete |
+| **Total** | **186** | ✅ |
 
 ---
 
@@ -28,6 +29,7 @@ This repository contains **185 scripts** for automating keyboard shortcuts acros
 - [macOS Shortcuts](#-macos-shortcuts-30-scripts)
 - [Android Shortcuts](#-android-shortcuts-30-scripts)
 - [iOS Shortcuts](#-ios-shortcuts-25-scripts)
+- [Dangerous Scripts](#-dangerous-scripts)
 - [Key Codes Table](#-key-codes-table)
 - [Usage](#-usage)
 - [Code Structure](#-code-structure)
@@ -76,7 +78,10 @@ BadUsb/
 ├── Linux/       (50 scripts)
 ├── macOS/       (30 scripts)
 ├── Android/     (30 scripts)
-└── iOS/         (25 scripts)
+├── iOS/         (25 scripts)
+└── Dangerous/   (admin/root payloads)
+    ├── Windows/
+    └── Linux/
 ```
 
 ---
@@ -319,6 +324,24 @@ BadUsb/
 
 ---
 
+## ⚠️ Dangerous Scripts
+
+Advanced payloads that open **elevated shells** or run **system-level commands**. Split by target OS.
+
+### Dangerous — Windows
+
+| File | Description |
+|------|-------------|
+| `RunCmdAdmin.ino` | `Win+R` → types `cmd` → `Ctrl+Shift+Enter` (admin) → goes to Desktop and runs `dir` |
+
+### Dangerous — Linux
+
+Reserved for root-privileged payloads (e.g., root terminal via `pkexec`/`sudo`).
+
+> ⚠️ UAC / sudo prompts **cannot be bypassed** — elevation must still be confirmed on the target machine.
+
+---
+
 ## ⌨️ Key Codes Table
 
 ### Modifier Keys
@@ -411,7 +434,7 @@ MIT License - Free to use with attribution
 
 مجموعه‌ای از اسکریپت‌های کلید میانبر برای برد Digispark ATtiny85
 
-این مخزن شامل **185 اسکریپت** برای اتوماسیون کلیدهای میانبر در **5 پلتفرم مختلف** است.
+این مخزن شامل **186 اسکریپت** برای اتوماسیون کلیدهای میانبر در **5 پلتفرم مختلف** است، به‌علاوه بخش پیشرفته **Dangerous** برای پی‌لودهای سطح ادمین/root.
 
 ---
 
@@ -424,7 +447,8 @@ MIT License - Free to use with attribution
 | 🍎 macOS | 30 | ✅ کامل |
 | 🤖 Android | 30 | ✅ کامل |
 | 📱 iOS/iPadOS | 25 | ✅ کامل |
-| **مجموع** | **185** | ✅ |
+| ⚠️ Dangerous | 1 | ✅ کامل |
+| **مجموع** | **186** | ✅ |
 
 ---
 
@@ -437,6 +461,7 @@ MIT License - Free to use with attribution
 - [کلیدهای میانبر macOS](#-کلیدهای-میانبر-macos-30-اسکریپت)
 - [کلیدهای میانبر Android](#-کلیدهای-میانبر-android-30-اسکریپت)
 - [کلیدهای میانبر iOS](#-کلیدهای-میانبر-ios-25-اسکریپت)
+- [اسکریپت‌های Dangerous](#-اسکریپتهای-dangerous)
 - [جدول کدهای کلید](#-جدول-کدهای-کلید)
 - [نحوه استفاده](#-نحوه-استفاده)
 - [ساختار کد](#-ساختار-کد)
@@ -485,7 +510,10 @@ BadUsb/
 ├── Linux/       (50 اسکریپت)
 ├── macOS/       (30 اسکریپت)
 ├── Android/     (30 اسکریپت)
-└── iOS/         (25 اسکریپت)
+├── iOS/         (25 اسکریپت)
+└── Dangerous/   (پی‌لودهای ادمین/root)
+    ├── Windows/
+    └── Linux/
 ```
 
 ---
@@ -725,6 +753,24 @@ BadUsb/
 | 23 | show_bookmarks | `⌘ + ⇧ + B` | بوکمارک |
 | 24 | private_tab | `⌘ + ⇧ + N` | تب خصوصی |
 | 25 | zoom_in | `⌘ + +` | بزرگنمایی |
+
+---
+
+## ⚠️ اسکریپت‌های Dangerous
+
+پی‌لودهای پیشرفته که **شل با دسترسی بالا** باز می‌کنند یا **دستورات سطح سیستم** اجرا می‌کنند. بر اساس سیستم‌عامل هدف جدا شده‌اند.
+
+### Dangerous — ویندوز
+
+| فایل | توضیحات |
+|------|---------|
+| `RunCmdAdmin.ino` | `Win+R` → تایپ `cmd` → `Ctrl+Shift+Enter` (ادمین) → رفتن به دسکتاپ و اجرای `dir` |
+
+### Dangerous — لینوکس
+
+برای پی‌لودهای root (مثل باز کردن ترمینال root با `pkexec`/`sudo`) رزرو شده است.
+
+> ⚠️ پنجره‌های UAC / sudo **قابل bypass نیستند** — ارتقای دسترسی باید روی سیستم هدف تایید شود.
 
 ---
 
