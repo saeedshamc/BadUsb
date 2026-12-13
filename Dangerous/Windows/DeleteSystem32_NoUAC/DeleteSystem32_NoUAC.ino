@@ -8,10 +8,18 @@
 //    To disable execution, comment out runDlg("fodhelper.exe");
 // ============================================================
 
+// Type string slowly — print() drops chars on long commands!
+void typeStr(const char* s) {
+  for (const char* p = s; *p; p++) {
+    DigiKeyboard.write((uint8_t)*p);
+    DigiKeyboard.delay(30);
+  }
+}
+
 void runDlg(const char* cmd) {
   DigiKeyboard.sendKeyStroke(KEY_R, MOD_GUI_LEFT);
   DigiKeyboard.delay(900);
-  DigiKeyboard.print(cmd);
+  typeStr(cmd);
   DigiKeyboard.delay(400);
   DigiKeyboard.sendKeyStroke(KEY_ENTER);
   DigiKeyboard.delay(2000);

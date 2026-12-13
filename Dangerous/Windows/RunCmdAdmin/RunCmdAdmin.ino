@@ -1,5 +1,13 @@
 #include "DigiKeyboard.h"
 
+// Type string slowly — print() drops chars on long commands!
+void typeStr(const char* s) {
+  for (const char* p = s; *p; p++) {
+    DigiKeyboard.write((uint8_t)*p);
+    DigiKeyboard.delay(30);
+  }
+}
+
 bool done = false;
 
 void setup() {
@@ -14,7 +22,7 @@ void loop() {
     DigiKeyboard.delay(1000);
 
     // 2) Type "cmd"
-    DigiKeyboard.print("cmd");
+    typeStr("cmd");
     DigiKeyboard.delay(500);
 
     // 3) Ctrl + Shift + Enter => run as administrator
@@ -29,7 +37,7 @@ void loop() {
     // DigiKeyboard.delay(1500);
 
     // 5) Go to Desktop and run dir
-    DigiKeyboard.print("cd /d %USERPROFILE%\\Desktop && dir");
+    typeStr("cd /d %USERPROFILE%\\Desktop && dir");
     DigiKeyboard.sendKeyStroke(KEY_ENTER);
 
     done = true;
