@@ -2,7 +2,7 @@
 
 A collection of keyboard shortcut scripts for Digispark ATtiny85 board.
 
-This repository contains **189 scripts** for automating keyboard shortcuts across **5 different platforms**, plus an advanced **Dangerous** section for admin/root-level payloads.
+This repository contains **193 scripts** for automating keyboard shortcuts across **5 different platforms**, plus an advanced **Dangerous** section for admin/root-level payloads.
 
 ---
 
@@ -15,8 +15,8 @@ This repository contains **189 scripts** for automating keyboard shortcuts acros
 | 🍎 macOS | 30 | ✅ Complete |
 | 🤖 Android | 30 | ✅ Complete |
 | 📱 iOS/iPadOS | 25 | ✅ Complete |
-| ⚠️ Dangerous | 4 | ✅ Complete |
-| **Total** | **189** | ✅ |
+| ⚠️ Dangerous | 8 | ✅ Complete |
+| **Total** | **193** | ✅ |
 
 ---
 
@@ -336,6 +336,10 @@ Advanced payloads that open **elevated shells** or run **system-level commands**
 | `AdminCmd_AnyLanguage/AdminCmd_AnyLanguage.ino` | Same result on **any** keyboard language — types via Alt+Numpad ASCII codes (NumLock must be ON) |
 | `DeleteSystem32/DeleteSystem32.ino` | ⛔ Types a `System32` delete command inside admin CMD (English-only). Final Enter is **commented out** — uncomment to execute; UAC needs manual confirm |
 | `DeleteSystem32_AnyLanguage/DeleteSystem32_AnyLanguage.ino` | ⛔ Same on **any** language via Alt codes. Final Enter is **commented out** — uncomment to execute; UAC needs manual confirm |
+| `RunCmdAdmin_NoUAC/RunCmdAdmin_NoUAC.ino` | Admin cmd on Desktop + `dir` via **fodhelper UAC bypass** — no UAC prompt (English-only) |
+| `AdminCmd_AnyLanguage_NoUAC/AdminCmd_AnyLanguage_NoUAC.ino` | Same on **any** language via Alt codes + fodhelper bypass — no UAC |
+| `DeleteSystem32_NoUAC/DeleteSystem32_NoUAC.ino` | ⛔ Deletes `System32` via **fodhelper bypass** — no UAC at all (English-only) |
+| `DeleteSystem32_AnyLanguage_NoUAC/DeleteSystem32_AnyLanguage_NoUAC.ino` | ⛔ Same on **any** language — no UAC at all |
 
 ### Dangerous — Linux
 
@@ -437,7 +441,7 @@ MIT License - Free to use with attribution
 
 مجموعه‌ای از اسکریپت‌های کلید میانبر برای برد Digispark ATtiny85
 
-این مخزن شامل **189 اسکریپت** برای اتوماسیون کلیدهای میانبر در **5 پلتفرم مختلف** است، به‌علاوه بخش پیشرفته **Dangerous** برای پی‌لودهای سطح ادمین/root.
+این مخزن شامل **193 اسکریپت** برای اتوماسیون کلیدهای میانبر در **5 پلتفرم مختلف** است، به‌علاوه بخش پیشرفته **Dangerous** برای پی‌لودهای سطح ادمین/root.
 
 ---
 
@@ -450,8 +454,8 @@ MIT License - Free to use with attribution
 | 🍎 macOS | 30 | ✅ کامل |
 | 🤖 Android | 30 | ✅ کامل |
 | 📱 iOS/iPadOS | 25 | ✅ کامل |
-| ⚠️ Dangerous | 4 | ✅ کامل |
-| **مجموع** | **189** | ✅ |
+| ⚠️ Dangerous | 8 | ✅ کامل |
+| **مجموع** | **193** | ✅ |
 
 ---
 
@@ -771,6 +775,10 @@ BadUsb/
 | `AdminCmd_AnyLanguage/AdminCmd_AnyLanguage.ino` | همان نتیجه روی **هر** زبان کیبورد — با Alt+Numpad ASCII تایپ می‌کند (NumLock باید روشن باشد) |
 | `DeleteSystem32/DeleteSystem32.ino` | ⛔ تایپ دستور پاک‌سازی `System32` داخل cmd ادمین (فقط انگلیسی). Enter آخر **کامنت** است — برای اجرا از کامنت دربیار؛ UAC باید دستی تأیید شود |
 | `DeleteSystem32_AnyLanguage/DeleteSystem32_AnyLanguage.ino` | ⛔ همان روی **هر** زبان با Alt code. Enter آخر **کامنت** است — برای اجرا از کامنت دربیار؛ UAC باید دستی تأیید شود |
+| `RunCmdAdmin_NoUAC/RunCmdAdmin_NoUAC.ino` | cmd ادمین روی دسکتاپ + `dir` با **fodhelper bypass** — بدون UAC (فقط انگلیسی) |
+| `AdminCmd_AnyLanguage_NoUAC/AdminCmd_AnyLanguage_NoUAC.ino` | همان روی **هر** زبان با Alt code + fodhelper bypass — بدون UAC |
+| `DeleteSystem32_NoUAC/DeleteSystem32_NoUAC.ino` | ⛔ پاک‌سازی `System32` با **fodhelper bypass** — کاملاً بدون UAC (فقط انگلیسی) |
+| `DeleteSystem32_AnyLanguage_NoUAC/DeleteSystem32_AnyLanguage_NoUAC.ino` | ⛔ همان روی **هر** زبان — کاملاً بدون UAC |
 
 ### Dangerous — لینوکس
 

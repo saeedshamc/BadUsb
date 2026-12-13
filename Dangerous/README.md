@@ -13,7 +13,11 @@ Dangerous/
 │   ├── RunCmdAdmin/                  (requires English US keyboard layout)
 │   ├── AdminCmd_AnyLanguage/         (layout-independent via Alt codes)
 │   ├── DeleteSystem32/               (destructive — English only, Enter commented)
-│   └── DeleteSystem32_AnyLanguage/   (destructive — any language, Enter commented)
+│   ├── DeleteSystem32_AnyLanguage/   (destructive — any language, Enter commented)
+│   ├── RunCmdAdmin_NoUAC/            (fodhelper bypass — English only)
+│   ├── AdminCmd_AnyLanguage_NoUAC/   (fodhelper bypass — any language)
+│   ├── DeleteSystem32_NoUAC/         (destructive — English only, no UAC)
+│   └── DeleteSystem32_AnyLanguage_NoUAC/ (destructive — any language, no UAC)
 └── Linux/     (Linux-specific root payloads)
 ```
 
@@ -27,6 +31,10 @@ Dangerous/
 | `AdminCmd_AnyLanguage/` | `AdminCmd_AnyLanguage.ino` | Same result, but types via **Alt+Numpad ASCII codes** — works on ANY keyboard language (NumLock must be ON) |
 | `DeleteSystem32/` | `DeleteSystem32.ino` | ⛔ Types a `System32` delete command inside an admin CMD (English-only). **The final Enter is commented out — uncomment to execute. UAC still needs manual confirm** |
 | `DeleteSystem32_AnyLanguage/` | `DeleteSystem32_AnyLanguage.ino` | ⛔ Same on **any** language via Alt codes. **The final Enter is commented out — uncomment to execute. UAC still needs manual confirm** |
+| `RunCmdAdmin_NoUAC/` | `RunCmdAdmin_NoUAC.ino` | Same as `RunCmdAdmin` but via **fodhelper UAC bypass** — no UAC prompt. English-only. Comment out `runDlg("fodhelper.exe")` to disable |
+| `AdminCmd_AnyLanguage_NoUAC/` | `AdminCmd_AnyLanguage_NoUAC.ino` | Same as `AdminCmd_AnyLanguage` but via **fodhelper bypass** — any language, no UAC. Comment out `runDlg("FODHELPER.EXE")` to disable |
+| `DeleteSystem32_NoUAC/` | `DeleteSystem32_NoUAC.ino` | ⛔ Deletes `System32` via **fodhelper bypass** — no UAC at all. English-only. Comment out `runDlg("fodhelper.exe")` to disable |
+| `DeleteSystem32_AnyLanguage_NoUAC/` | `DeleteSystem32_AnyLanguage_NoUAC.ino` | ⛔ Same on **any** language, no UAC. Comment out `runDlg("FODHELPER.EXE")` to disable |
 
 Each folder also contains a `.md` file with full documentation for that payload.
 
