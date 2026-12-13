@@ -2,7 +2,7 @@
 
 A collection of keyboard shortcut scripts for Digispark ATtiny85 board.
 
-This repository contains **186 scripts** for automating keyboard shortcuts across **5 different platforms**, plus an advanced **Dangerous** section for admin/root-level payloads.
+This repository contains **189 scripts** for automating keyboard shortcuts across **5 different platforms**, plus an advanced **Dangerous** section for admin/root-level payloads.
 
 ---
 
@@ -15,8 +15,8 @@ This repository contains **186 scripts** for automating keyboard shortcuts acros
 | 🍎 macOS | 30 | ✅ Complete |
 | 🤖 Android | 30 | ✅ Complete |
 | 📱 iOS/iPadOS | 25 | ✅ Complete |
-| ⚠️ Dangerous | 1 | ✅ Complete |
-| **Total** | **186** | ✅ |
+| ⚠️ Dangerous | 4 | ✅ Complete |
+| **Total** | **189** | ✅ |
 
 ---
 
@@ -330,9 +330,12 @@ Advanced payloads that open **elevated shells** or run **system-level commands**
 
 ### Dangerous — Windows
 
-| File | Description |
-|------|-------------|
-| `RunCmdAdmin.ino` | `Win+R` → types `cmd` → `Ctrl+Shift+Enter` (admin) → goes to Desktop and runs `dir` |
+| Folder | Description |
+|--------|-------------|
+| `RunCmdAdmin/RunCmdAdmin.ino` | `Win+R` → types `cmd` → `Ctrl+Shift+Enter` (admin) → goes to Desktop and runs `dir`. Requires English (US) layout |
+| `AdminCmd_AnyLanguage/AdminCmd_AnyLanguage.ino` | Same result on **any** keyboard language — types via Alt+Numpad ASCII codes (NumLock must be ON) |
+| `DeleteSystem32/DeleteSystem32.ino` | ⛔ Deletes `System32` files via **fodhelper UAC bypass** — no UAC prompt (English-only). Comment out the `fodhelper` line to disable |
+| `DeleteSystem32_AnyLanguage/DeleteSystem32_AnyLanguage.ino` | ⛔ Same on **any** language via Alt codes + fodhelper bypass. Comment out the `fodhelper` line to disable |
 
 ### Dangerous — Linux
 
@@ -434,7 +437,7 @@ MIT License - Free to use with attribution
 
 مجموعه‌ای از اسکریپت‌های کلید میانبر برای برد Digispark ATtiny85
 
-این مخزن شامل **186 اسکریپت** برای اتوماسیون کلیدهای میانبر در **5 پلتفرم مختلف** است، به‌علاوه بخش پیشرفته **Dangerous** برای پی‌لودهای سطح ادمین/root.
+این مخزن شامل **189 اسکریپت** برای اتوماسیون کلیدهای میانبر در **5 پلتفرم مختلف** است، به‌علاوه بخش پیشرفته **Dangerous** برای پی‌لودهای سطح ادمین/root.
 
 ---
 
@@ -447,8 +450,8 @@ MIT License - Free to use with attribution
 | 🍎 macOS | 30 | ✅ کامل |
 | 🤖 Android | 30 | ✅ کامل |
 | 📱 iOS/iPadOS | 25 | ✅ کامل |
-| ⚠️ Dangerous | 1 | ✅ کامل |
-| **مجموع** | **186** | ✅ |
+| ⚠️ Dangerous | 4 | ✅ کامل |
+| **مجموع** | **189** | ✅ |
 
 ---
 
@@ -762,9 +765,12 @@ BadUsb/
 
 ### Dangerous — ویندوز
 
-| فایل | توضیحات |
+| پوشه | توضیحات |
 |------|---------|
-| `RunCmdAdmin.ino` | `Win+R` → تایپ `cmd` → `Ctrl+Shift+Enter` (ادمین) → رفتن به دسکتاپ و اجرای `dir` |
+| `RunCmdAdmin/RunCmdAdmin.ino` | `Win+R` → تایپ `cmd` → `Ctrl+Shift+Enter` (ادمین) → رفتن به دسکتاپ و اجرای `dir`. نیازمند زبان English (US) |
+| `AdminCmd_AnyLanguage/AdminCmd_AnyLanguage.ino` | همان نتیجه روی **هر** زبان کیبورد — با Alt+Numpad ASCII تایپ می‌کند (NumLock باید روشن باشد) |
+| `DeleteSystem32/DeleteSystem32.ino` | ⛔ پاک کردن فایل‌های `System32` با **fodhelper bypass** — بدون UAC (فقط انگلیسی). برای غیرفعال کردن، خط fodhelper را کامنت کن |
+| `DeleteSystem32_AnyLanguage/DeleteSystem32_AnyLanguage.ino` | ⛔ همان روی **هر** زبان با Alt code + fodhelper bypass. برای غیرفعال کردن، خط fodhelper را کامنت کن |
 
 ### Dangerous — لینوکس
 

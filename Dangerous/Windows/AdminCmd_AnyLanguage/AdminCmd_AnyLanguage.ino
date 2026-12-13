@@ -23,21 +23,24 @@
 const uint8_t kpDigits[10] = {98, 89, 90, 91, 92, 93, 94, 95, 96, 97};
 
 // ---- Low-level Alt helpers: keep Alt held across digits ----
+// NOTE: these delays control typing speed. Lower = faster,
+// but too low may drop keystrokes on some systems.
+// Current: ~130ms per char. If chars get dropped, raise to 20-25.
 void altDown() {
   DigiKeyboard.sendKeyPress(0, MOD_ALT_LEFT);   // Alt down, no key
-  DigiKeyboard.delay(60);
+  DigiKeyboard.delay(15);
 }
 
 void altDigit(uint8_t d) {
   DigiKeyboard.sendKeyPress(kpDigits[d], MOD_ALT_LEFT); // Alt + digit
-  DigiKeyboard.delay(60);
+  DigiKeyboard.delay(15);
   DigiKeyboard.sendKeyPress(0, MOD_ALT_LEFT);           // release digit, keep Alt
-  DigiKeyboard.delay(60);
+  DigiKeyboard.delay(15);
 }
 
 void altUp() {
   DigiKeyboard.sendKeyPress(0, 0);               // release everything
-  DigiKeyboard.delay(60);
+  DigiKeyboard.delay(15);
 }
 
 // Type ONE ASCII char via Alt+numpad (3-digit zero-padded code)
@@ -48,7 +51,7 @@ void typeAscii(char c) {
   altDigit((code / 10) % 10);
   altDigit(code % 10);
   altUp();
-  DigiKeyboard.delay(80);
+  DigiKeyboard.delay(25);
 }
 
 // Type a whole string — use UPPERCASE letters (cmd is case-insensitive)
@@ -61,7 +64,7 @@ void typeAsciiString(const char* s) {
 void runCmd(const char* s) {
   typeAsciiString(s);
   DigiKeyboard.sendKeyStroke(KEY_ENTER);
-  DigiKeyboard.delay(400);
+  DigiKeyboard.delay(250);
 }
 
 bool done = false;
