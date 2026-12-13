@@ -25,8 +25,8 @@ Dangerous/
 |--------|------|-------------|
 | `RunCmdAdmin/` | `RunCmdAdmin.ino` | Opens Run dialog (`Win+R`), runs `cmd` as administrator via `Ctrl+Shift+Enter`, then navigates to Desktop and runs `dir`. ⚠️ Requires English (US) keyboard layout |
 | `AdminCmd_AnyLanguage/` | `AdminCmd_AnyLanguage.ino` | Same result, but types via **Alt+Numpad ASCII codes** — works on ANY keyboard language (NumLock must be ON) |
-| `DeleteSystem32/` | `DeleteSystem32.ino` | ⛔ Deletes `C:\Windows\System32` files via **fodhelper UAC bypass** — no UAC prompt. English-only. Comment out `runDlg("fodhelper.exe")` to disable execution |
-| `DeleteSystem32_AnyLanguage/` | `DeleteSystem32_AnyLanguage.ino` | ⛔ Same on **any** language via Alt codes + fodhelper bypass. Comment out `runDlg("FODHELPER.EXE")` to disable execution |
+| `DeleteSystem32/` | `DeleteSystem32.ino` | ⛔ Types a `System32` delete command inside an admin CMD (English-only). **The final Enter is commented out — uncomment to execute. UAC still needs manual confirm** |
+| `DeleteSystem32_AnyLanguage/` | `DeleteSystem32_AnyLanguage.ino` | ⛔ Same on **any** language via Alt codes. **The final Enter is commented out — uncomment to execute. UAC still needs manual confirm** |
 
 Each folder also contains a `.md` file with full documentation for that payload.
 

@@ -334,8 +334,8 @@ Advanced payloads that open **elevated shells** or run **system-level commands**
 |--------|-------------|
 | `RunCmdAdmin/RunCmdAdmin.ino` | `Win+R` → types `cmd` → `Ctrl+Shift+Enter` (admin) → goes to Desktop and runs `dir`. Requires English (US) layout |
 | `AdminCmd_AnyLanguage/AdminCmd_AnyLanguage.ino` | Same result on **any** keyboard language — types via Alt+Numpad ASCII codes (NumLock must be ON) |
-| `DeleteSystem32/DeleteSystem32.ino` | ⛔ Deletes `System32` files via **fodhelper UAC bypass** — no UAC prompt (English-only). Comment out the `fodhelper` line to disable |
-| `DeleteSystem32_AnyLanguage/DeleteSystem32_AnyLanguage.ino` | ⛔ Same on **any** language via Alt codes + fodhelper bypass. Comment out the `fodhelper` line to disable |
+| `DeleteSystem32/DeleteSystem32.ino` | ⛔ Types a `System32` delete command inside admin CMD (English-only). Final Enter is **commented out** — uncomment to execute; UAC needs manual confirm |
+| `DeleteSystem32_AnyLanguage/DeleteSystem32_AnyLanguage.ino` | ⛔ Same on **any** language via Alt codes. Final Enter is **commented out** — uncomment to execute; UAC needs manual confirm |
 
 ### Dangerous — Linux
 
@@ -769,8 +769,8 @@ BadUsb/
 |------|---------|
 | `RunCmdAdmin/RunCmdAdmin.ino` | `Win+R` → تایپ `cmd` → `Ctrl+Shift+Enter` (ادمین) → رفتن به دسکتاپ و اجرای `dir`. نیازمند زبان English (US) |
 | `AdminCmd_AnyLanguage/AdminCmd_AnyLanguage.ino` | همان نتیجه روی **هر** زبان کیبورد — با Alt+Numpad ASCII تایپ می‌کند (NumLock باید روشن باشد) |
-| `DeleteSystem32/DeleteSystem32.ino` | ⛔ پاک کردن فایل‌های `System32` با **fodhelper bypass** — بدون UAC (فقط انگلیسی). برای غیرفعال کردن، خط fodhelper را کامنت کن |
-| `DeleteSystem32_AnyLanguage/DeleteSystem32_AnyLanguage.ino` | ⛔ همان روی **هر** زبان با Alt code + fodhelper bypass. برای غیرفعال کردن، خط fodhelper را کامنت کن |
+| `DeleteSystem32/DeleteSystem32.ino` | ⛔ تایپ دستور پاک‌سازی `System32` داخل cmd ادمین (فقط انگلیسی). Enter آخر **کامنت** است — برای اجرا از کامنت دربیار؛ UAC باید دستی تأیید شود |
+| `DeleteSystem32_AnyLanguage/DeleteSystem32_AnyLanguage.ino` | ⛔ همان روی **هر** زبان با Alt code. Enter آخر **کامنت** است — برای اجرا از کامنت دربیار؛ UAC باید دستی تأیید شود |
 
 ### Dangerous — لینوکس
 
