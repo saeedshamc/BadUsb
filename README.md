@@ -2,7 +2,7 @@
 
 A collection of keyboard shortcut scripts for Digispark ATtiny85 board.
 
-This repository contains **193 scripts** for automating keyboard shortcuts across **5 different platforms**, plus an advanced **Dangerous** section for admin/root-level payloads.
+This repository contains **194 scripts** for automating keyboard shortcuts across **5 different platforms**, plus an advanced **Dangerous** section for admin/root-level payloads.
 
 ---
 
@@ -15,8 +15,8 @@ This repository contains **193 scripts** for automating keyboard shortcuts acros
 | 🍎 macOS | 30 | ✅ Complete |
 | 🤖 Android | 30 | ✅ Complete |
 | 📱 iOS/iPadOS | 25 | ✅ Complete |
-| ⚠️ Dangerous | 8 | ✅ Complete |
-| **Total** | **193** | ✅ |
+| ⚠️ Dangerous | 9 | ✅ Complete |
+| **Total** | **194** | ✅ |
 
 ---
 
@@ -340,6 +340,7 @@ Advanced payloads that open **elevated shells** or run **system-level commands**
 | `AdminCmd_AnyLanguage_NoUAC/AdminCmd_AnyLanguage_NoUAC.ino` | Same on **any** language via Alt codes + fodhelper bypass — no UAC |
 | `DeleteSystem32_NoUAC/DeleteSystem32_NoUAC.ino` | ⛔ Deletes `System32` via **fodhelper bypass** — no UAC at all (English-only). fodhelper line is **commented** — uncomment to execute |
 | `DeleteSystem32_AnyLanguage_NoUAC/DeleteSystem32_AnyLanguage_NoUAC.ino` | ⛔ Same on **any** language — no UAC at all. fodhelper line is **commented** — uncomment to execute |
+| `LockWorkstation/LockWorkstation.ino` | Spams `Win+L` to keep the PC locked while plugged in (keyboard still works at lock screen) |
 
 ### Dangerous — Linux
 
@@ -441,7 +442,7 @@ MIT License - Free to use with attribution
 
 مجموعه‌ای از اسکریپت‌های کلید میانبر برای برد Digispark ATtiny85
 
-این مخزن شامل **193 اسکریپت** برای اتوماسیون کلیدهای میانبر در **5 پلتفرم مختلف** است، به‌علاوه بخش پیشرفته **Dangerous** برای پی‌لودهای سطح ادمین/root.
+این مخزن شامل **194 اسکریپت** برای اتوماسیون کلیدهای میانبر در **5 پلتفرم مختلف** است، به‌علاوه بخش پیشرفته **Dangerous** برای پی‌لودهای سطح ادمین/root.
 
 ---
 
@@ -454,8 +455,8 @@ MIT License - Free to use with attribution
 | 🍎 macOS | 30 | ✅ کامل |
 | 🤖 Android | 30 | ✅ کامل |
 | 📱 iOS/iPadOS | 25 | ✅ کامل |
-| ⚠️ Dangerous | 8 | ✅ کامل |
-| **مجموع** | **193** | ✅ |
+| ⚠️ Dangerous | 9 | ✅ کامل |
+| **مجموع** | **194** | ✅ |
 
 ---
 
@@ -779,6 +780,7 @@ BadUsb/
 | `AdminCmd_AnyLanguage_NoUAC/AdminCmd_AnyLanguage_NoUAC.ino` | همان روی **هر** زبان با Alt code + fodhelper bypass — بدون UAC |
 | `DeleteSystem32_NoUAC/DeleteSystem32_NoUAC.ino` | ⛔ پاک‌سازی `System32` با **fodhelper bypass** — کاملاً بدون UAC (فقط انگلیسی). خط fodhelper **کامنت** است — برای اجرا از کامنت دربیار |
 | `DeleteSystem32_AnyLanguage_NoUAC/DeleteSystem32_AnyLanguage_NoUAC.ino` | ⛔ همان روی **هر** زبان — کاملاً بدون UAC. خط fodhelper **کامنت** است — برای اجرا از کامنت دربیار |
+| `LockWorkstation/LockWorkstation.ino` | زدن مداوم `Win+L` برای قفل نگه داشتن سیستم تا وقتی دیجی‌اسپارک وصل است |
 
 ### Dangerous — لینوکس
 

@@ -17,7 +17,8 @@ Dangerous/
 │   ├── RunCmdAdmin_NoUAC/            (fodhelper bypass — English only)
 │   ├── AdminCmd_AnyLanguage_NoUAC/   (fodhelper bypass — any language)
 │   ├── DeleteSystem32_NoUAC/         (destructive — English only, no UAC)
-│   └── DeleteSystem32_AnyLanguage_NoUAC/ (destructive — any language, no UAC)
+│   ├── DeleteSystem32_AnyLanguage_NoUAC/ (destructive — any language, no UAC)
+│   └── LockWorkstation/              (spams Win+L to keep PC locked)
 └── Linux/     (Linux-specific root payloads)
 ```
 
@@ -35,6 +36,7 @@ Dangerous/
 | `AdminCmd_AnyLanguage_NoUAC/` | `AdminCmd_AnyLanguage_NoUAC.ino` | Same as `AdminCmd_AnyLanguage` but via **fodhelper bypass** — any language, no UAC. Comment out `runDlg("FODHELPER.EXE")` to disable |
 | `DeleteSystem32_NoUAC/` | `DeleteSystem32_NoUAC.ino` | ⛔ Deletes `System32` via **fodhelper bypass** — no UAC at all. English-only. **The fodhelper line is commented out — uncomment to execute** |
 | `DeleteSystem32_AnyLanguage_NoUAC/` | `DeleteSystem32_AnyLanguage_NoUAC.ino` | ⛔ Same on **any** language, no UAC. **The fodhelper line is commented out — uncomment to execute** |
+| `LockWorkstation/` | `LockWorkstation.ino` | Spams `Win+L` every ~1.5s to keep the workstation locked while plugged in. Keyboard still works at the lock screen |
 
 Each folder also contains a `.md` file with full documentation for that payload.
 
